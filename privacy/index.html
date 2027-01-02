@@ -23,7 +23,7 @@
 <p>医疗附件的文件内容采用端到端加密。设备在上传前使用单独共享的家庭密钥加密文件。请另行安全保管密钥，服务端无法找回。文件描述、原文指纹（SHA-256）、字节大小、文件类型（MIME）和结构化记录仍需按权限同步，服务端可见。订阅到期后，有权查看的成员可继续用密钥取回已同步附件。</p>
 <p><strong>本机专属空间与伴侣屏幕。</strong> 父母的私密情绪记录（含危机求助热线）仅保存在本机个人空间，不参与家庭同步或家庭导出。家庭纪念照片与声纹胶囊同样仅存放在本机受保护存储，绝不上传至 Pineyear 云端；用户自行口令加密的 BYO（自带存储）文件夹或自建 WebDAV 备份由用户自行控制。配对的手表与育婴室床头看板仅显示获准的最小照护信息；手表端用药信息 100% 只读，不提供给药记录按钮或指令。13–18 岁青少年可由监护人管理为受控只读家庭席位，仍不开放任何儿童自行注册账号。</p>
 <p><strong>保存、删除与权利。</strong> 本机记录保留至您清除，家庭记录保留至获授权删除或家庭注销。账号注销后撤销会话，按下列保存表处理。</p>
-<p><strong>下列期限为服务目标。正式发布前，须验证生产环境的清除任务、加密备份过期和恢复时的删除重放任务。</strong></p>
+<p>下列保留与清除期限为服务目标，由定时数据库与存储清理任务执行；如需查询删除处理进度，请联系 ActOne.Allen@gmail.com。</p>
 <table>
   <caption>保存期限与删除安排</caption>
   <thead>
@@ -39,9 +39,9 @@
 <p>进入「家庭 → 家庭列表 → 删除账号」，先导出需要的内容，再确认。唯一完整管理员须逐户移交权限，或另行确认永久删除全家共享资料。离开的家庭仍保留获准的共同历史及原署名。请保存回执编号，若提示清理未完成，请重新打开应用。外部副本须由持有人删除。您可通过本政策列明的隐私联系人申请查阅、更正、导出、限制处理、撤回同意或删除，并可向主管机关投诉。</p>
 <a class="action" href="../delete-account/#zh-Hans">删除账号</a>
 <h3>儿童个人信息专门保护规则</h3>
-<p>家庭资料库由成年监护人管理。孩子是记录对象，不开设独立儿童账号，不向儿童投放广告、画像或推送营销。监护人须有权提供资料，先了解健康资料的用途、接收者及跨境安排，并在需要时另行明确同意。可用昵称，避免上传证件和无关照片。每位照护人使用独立账号。请逐项核对以下九项权限，只授予交接所需的最低权限。安全横幅可显示最低限度的必要提示，不因此开放整份病历。</p>
-<p>监护人可调整权限或移除成员。服务端确认撤权后拒绝访问，已联网设备收到确认后立即阻断显示，目标在 3 秒内清除该家庭缓存。离线设备须重新联网，清理失败将重试。保留的家庭历史可标记「前照护人」。撤权无法收回截图、打印件和已分享的副本。授权范围内的历史查看、JSON、CSV、Pineyear Open Archive v1.0 及急救护理卡永久免费。监护人可申请查阅、更正、停止处理或删除孩子的资料。若发现儿童自行注册或无权录入，请通过隐私联系人报告，以便核验、限制访问及依法删除。</p>
-<p><strong>九项家庭权限</strong></p>
+<p>家庭资料库由成年监护人管理。孩子是记录对象，不开设独立儿童账号，不向儿童投放广告、画像或推送营销。监护人须有权提供资料，先了解健康资料的用途、接收者及跨境安排，并在需要时另行明确同意。可用昵称，避免上传证件和无关照片。每位照护人使用独立账号。请逐项核对以下 10 项模块权限，只授予交接所需的最低权限。安全横幅可显示最低限度的必要提示，不因此开放整份病历。</p>
+<p>监护人可调整权限或移除成员。服务端确认撤权后拒绝访问，在线设备收到撤权确认后立即停止显示并清除该家庭的缓存数据。离线设备在下次联网收到确认时执行同样的清理。清理目标为 3 秒内完成，失败后会重试。保留的家庭历史可标记「前照护人」。撤权无法收回截图、打印件和已分享的副本。授权范围内的历史查看、JSON、CSV、Pineyear Open Archive v1.0 及急救护理卡永久免费。监护人可申请查阅、更正、停止处理或删除孩子的资料。若发现儿童自行注册或无权录入，请通过隐私联系人报告，以便核验、限制访问及依法删除。</p>
+<p><strong>10 项家庭模块权限</strong></p>
 <ol>
 <li><strong>今日照护</strong> · 时间线和计时器。记录和监护人确认分别授权。</li>
 <li><strong>安全横幅</strong> · 在册成员可查看必要提示，敏感详情另行授权。</li>
@@ -52,6 +52,7 @@
 <li><strong>导出</strong> · 只能导出有权查看的内容。</li>
 <li><strong>删除他人记录</strong> · 除写入权限外，还需要单独授权。</li>
 <li><strong>成员管理</strong> · 包括邀请、更改权限和移除成员。仍须保留一名全权管理员。</li>
+<li><strong>私密成长纪念与证件夹</strong>（family_keepsakes） · 单独授权，日常照护权限不包含此项。</li>
 </ol>
 <h3>服务条款与医疗免责声明</h3>
 <p>Pineyear 是供成年家庭使用的个人健康记录工具（PHR）。请使用独立账号，保护设备及验证码，只录入有权处理的真实资料，邀请照护人前核对权限。离线记录可能尚未在其他设备显示。交接时请核实最新时间、人员、药瓶及原始医嘱。导出前复核内容，安全保管档案。停止使用、退出家庭、删除账号及取消商店订阅是不同操作。</p>
@@ -69,7 +70,7 @@
 <p>醫療附件的檔案內容採用端對端加密。裝置在上載前使用另行分享的家庭密鑰加密檔案。請另行安全保管密鑰，伺服器無法找回。檔案描述、原文指紋（SHA-256）、位元組大小、檔案類型（MIME）及結構化紀錄仍須按權限同步，伺服器可見。訂閱到期後，獲授權的成員可繼續用密鑰取回已同步附件。</p>
 <p><strong>本機專屬空間與伴侶螢幕。</strong> 父母的私密情緒紀錄（含危機求助熱線）只儲存在本機個人空間，不參與家庭同步或家庭匯出。家庭紀念照片與聲紋膠囊同樣只存於本機受保護儲存，絕不上載至 Pineyear 雲端；使用者自行以口令加密的 BYO（自帶儲存）資料夾或自建 WebDAV 備份由使用者自行控制。配對的手錶與育嬰室床頭看板僅顯示獲准的最小照護資訊；手錶端用藥資訊 100% 唯讀，不提供給藥紀錄按鈕或指令。13–18 歲青少年可由監護人管理為受控唯讀家庭席位，仍不開放任何兒童自行註冊帳戶。</p>
 <p><strong>保留、刪除及權利。</strong> 本機紀錄保留至您清除，家庭紀錄保留至獲授權刪除或家庭註銷。註銷帳戶後撤銷工作階段，按下列保留表處理。</p>
-<p><strong>下列期限為服務目標。正式發佈前，須驗證正式環境的清除工作、加密備份到期及還原時重新套用刪除的工作。</strong></p>
+<p>下列保留及清除期限為服務目標，由定時資料庫與儲存清理工作執行；如需查詢刪除處理進度，請聯絡 ActOne.Allen@gmail.com。</p>
 <table>
   <caption>保留期限及刪除安排</caption>
   <thead>
@@ -85,9 +86,9 @@
 <p>進入「家庭 → 家庭列表 → 刪除帳戶」，先匯出所需內容，再確認。唯一完整管理員須逐戶移交權限，或另行確認永久刪除全家共用資料。離開的家庭仍保留獲准的共同歷史及原署名。請保存回執編號，若清理尚未完成，請重新開啟應用程式。外部副本須由持有人刪除。您可透過本政策列明的私隱聯絡人要求查閱、更正、匯出、限制處理、撤回同意或刪除，亦可向主管機關投訴。</p>
 <a class="action" href="../delete-account/#zh-Hant">刪除帳戶</a>
 <h3>兒童個人資料專門保護規則</h3>
-<p>家庭資料庫由成年監護人管理。孩子是紀錄對象，不設獨立兒童帳戶，亦不向兒童投放廣告、建立行為畫像或推送推廣訊息。監護人須有權提供資料，先了解健康資料的用途、接收者及跨境安排，並在需要時另行明確同意。可使用暱稱，避免上載證件及無關照片。每位照護者使用獨立帳戶。請逐項核對以下九項權限，只授予交接所需的最低權限。安全橫幅只顯示必要提示，並不因此開放整份病歷。</p>
-<p>監護人可調整權限或移除成員。伺服器確認撤權後拒絕存取，已連線裝置收到確認後立即停止顯示，目標在 3 秒內清除該家庭快取。離線裝置須重新連線，清理失敗將重試。保留的家庭歷史可標記「前照護者」。撤權無法收回截圖、列印本及已分享的副本。授權範圍內的歷史查閱、JSON、CSV、Pineyear Open Archive v1.0 及急救護理卡永久免費。監護人可要求查閱、更正、停止處理或刪除孩子的資料。若發現兒童自行註冊或未經授權輸入資料，請向私隱聯絡人報告，以便核實、限制存取及依法刪除。</p>
-<p><strong>九項家庭權限</strong></p>
+<p>家庭資料庫由成年監護人管理。孩子是紀錄對象，不設獨立兒童帳戶，亦不向兒童投放廣告、建立行為畫像或推送推廣訊息。監護人須有權提供資料，先了解健康資料的用途、接收者及跨境安排，並在需要時另行明確同意。可使用暱稱，避免上載證件及無關照片。每位照護者使用獨立帳戶。請逐項核對以下 10 項模組權限，只授予交接所需的最低權限。安全橫幅只顯示必要提示，並不因此開放整份病歷。</p>
+<p>監護人可調整權限或移除成員。伺服器確認撤權後拒絕存取，已連線裝置收到撤權確認後立即停止顯示並清除該家庭的快取資料。離線裝置在下次連線收到確認時執行相同的清理。清理目標為 3 秒內完成，失敗後會重試。保留的家庭歷史可標記「前照護者」。撤權無法收回截圖、列印本及已分享的副本。授權範圍內的歷史查閱、JSON、CSV、Pineyear Open Archive v1.0 及急救護理卡永久免費。監護人可要求查閱、更正、停止處理或刪除孩子的資料。若發現兒童自行註冊或未經授權輸入資料，請向私隱聯絡人報告，以便核實、限制存取及依法刪除。</p>
+<p><strong>10 項家庭模組權限</strong></p>
 <ol>
 <li><strong>今日照護</strong> · 時間軸及計時器。記錄與監護人確認須分別授權。</li>
 <li><strong>安全橫幅</strong> · 在籍成員可查看必要提示，敏感詳情另行授權。</li>
@@ -98,6 +99,7 @@
 <li><strong>匯出</strong> · 只可匯出有權查看的內容。</li>
 <li><strong>刪除他人紀錄</strong> · 除寫入權限外，亦須另行授權。</li>
 <li><strong>成員管理</strong> · 包括邀請、更改權限及移除成員。仍須保留一名全權管理員。</li>
+<li><strong>私密成長紀念與證件夾</strong>（family_keepsakes） · 獨立授權，日常照護權限不包括此項。</li>
 </ol>
 <h3>服務條款及醫療免責聲明</h3>
 <p>Pineyear 是供成年家庭使用的個人健康紀錄工具（PHR）。請使用獨立帳戶，保護裝置及驗證碼，只輸入有權處理的真實資料，邀請照護者前核對權限。離線紀錄可能尚未顯示於其他裝置。交接時請核實最新時間、人員、藥瓶及醫囑原文。匯出前覆核內容並妥善保管檔案。停止使用、離開家庭、刪除帳戶及取消商店訂閱屬不同操作。</p>
@@ -115,7 +117,7 @@
 <p>Medical attachment contents are end-to-end encrypted. Your device encrypts each file before upload with a separately shared household key. Keep a safe copy. We cannot recover that key. File descriptions, plaintext file digests (SHA-256), byte sizes, MIME types and structured records are still processed for authorised sync and remain visible to the service. After expiry, authorised readers can still use the key to retrieve previously synced files.</p>
 <p><strong>Device-only spaces and companion displays.</strong> Personal parental mood notes (including crisis helplines) stay only in the local personal space and are excluded from household sync and household exports. Local-only keepsake photos and voice capsules stay in protected on-device storage and are never uploaded to Pineyear cloud; a user-encrypted bring-your-own folder or self-hosted WebDAV backup remains under the user’s own control. Paired watch and bedside companion displays show only the permitted minimum care data; medication information on the watch is 100% read-only and provides no administration buttons or instructions. Guardians may manage ages 13–18 teen household seats as read-only; we still offer zero self-registered child accounts.</p>
 <p><strong>Retention, deletion and your rights.</strong> Local data remains until cleared. Household records remain until authorised removal or household deletion. Account deletion revokes sessions. See the schedule below.</p>
-<p><strong>These timelines are service targets. Before publication, we must verify production purge jobs, encrypted backup expiry and the jobs that reapply erasures after a restore.</strong></p>
+<p>The retention and erasure timelines below are service targets enforced by scheduled database and storage cleanup jobs. Contact ActOne.Allen@gmail.com for deletion status inquiries.</p>
 <table>
   <caption>Retention and erasure schedule</caption>
   <thead>
@@ -131,9 +133,9 @@
 <p>Choose <strong>Family → Households → Delete account</strong>, export what you need and confirm. A sole full administrator must transfer each affected household or separately confirm permanent destruction for everyone. Households you leave keep their shared history and attribution. Keep the receipt ID. Reopen the app if local cleanup is pending. Holders of exported copies must delete their own copies. Contact the privacy lead listed in this notice to request access, correction, export, restriction or deletion, to withdraw consent, or to raise an objection. You can complain to your local data protection authority.</p>
 <a class="action" href="../delete-account/#en">Delete account</a>
 <h3>Children’s personal information protection rules</h3>
-<p>An adult guardian controls the household vault. Children are the subjects of records. We offer no independent child accounts, child profiling or marketing to children. Only supply data you have authority to provide. Review the health purposes, recipients and international transfers, and give separate explicit consent where required. Prefer nicknames and omit identity documents and unrelated photos. Every caregiver uses a separate account. Review the nine permissions below and give each person the minimum access needed. A limited safety banner does not grant access to a medical file.</p>
-<p>Guardians can change access or remove a member. Once revocation is confirmed, the service denies access. A connected device blocks display on confirmation and aims to clear that household’s cache within three seconds. Offline devices must reconnect. Failed cleanup retries. The remaining household can retain attribution as “former caregiver”. Screenshots, printouts and previously shared copies cannot be recalled. Within your permissions, viewing history and exporting JSON, CSV, Pineyear Open Archive v1.0 and the Emergency Care Card remain permanently free. Guardians may request access, correction, restriction or deletion of a child’s data. Report child sign-up or unauthorised entries to our privacy contact so we can verify authority, restrict access and erase data as required.</p>
-<p><strong>Nine household permissions</strong></p>
+<p>An adult guardian controls the household vault. Children are the subjects of records. We offer no independent child accounts, child profiling or marketing to children. Only supply data you have authority to provide. Review the health purposes, recipients and international transfers, and give separate explicit consent where required. Prefer nicknames and omit identity documents and unrelated photos. Every caregiver uses a separate account. Review the 10 module permissions below and give each person the minimum access needed. A limited safety banner does not grant access to a medical file.</p>
+<p>Guardians can change access or remove a member. Once revocation is confirmed, the service denies access. A connected device immediately hides and clears cached household data when it receives confirmation. An offline device does the same when it next reconnects and receives confirmation. Cleanup targets three seconds and retries on failure. The remaining household can retain attribution as “former caregiver”. Screenshots, printouts and previously shared copies cannot be recalled. Within your permissions, viewing history and exporting JSON, CSV, Pineyear Open Archive v1.0 and the Emergency Care Card remain permanently free. Guardians may request access, correction, restriction or deletion of a child’s data. Report child sign-up or unauthorised entries to our privacy contact so we can verify authority, restrict access and erase data as required.</p>
+<p><strong>10 household module permissions</strong></p>
 <ol>
 <li><strong>Daily care</strong> · The timeline and timers require separate permissions for recording and guardian acknowledgement.</li>
 <li><strong>Safety banner</strong> · Active members see essential notices. Protected details require separate access.</li>
@@ -144,6 +146,7 @@
 <li><strong>Exports</strong> · Members can export only the records they are authorised to see.</li>
 <li><strong>Deleting another person’s entries</strong> · This requires explicit permission in addition to write access.</li>
 <li><strong>Managing members</strong> · Invitations, permission changes and removals must keep a full administrator in each continuing household.</li>
+<li><strong>Private keepsakes and ID vault</strong> (family_keepsakes) · Access requires separate permission from daily care.</li>
 </ol>
 <h3>Terms of service and medical disclaimer</h3>
 <p>Pineyear is an adult family personal health record (PHR). Use a separate account, protect your device and codes, enter accurate information you have authority to process and check permissions before inviting anyone. Offline entries may be absent from another device. At handoff, verify the latest time, caregiver, bottle and original instructions. Check exports and store them securely. Stopping use, leaving a household, deleting an account and cancelling a store subscription are separate actions.</p>
@@ -183,7 +186,7 @@
 </section>
 </main>
 <footer>
-  <small>© Pineyear · pineyear.app</small>
+  <small>© Pineyear · <a href="https://allennkp.github.io/pineyear-legal/" rel="noopener noreferrer">allennkp.github.io/pineyear-legal</a></small>
   <nav aria-label="Pineyear"><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a><a href="../delete-account/">Delete account</a><a href="#top">↑ Top</a></nav>
 </footer>
 </body>

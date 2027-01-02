@@ -6,13 +6,67 @@
   <title>Pineyear｜长伴 · 長伴 · Pineyear</title>
   <link rel="stylesheet" href="./styles.css">
 </head>
-<body>
+<body class="showcase">
 <header id="top">
   <a class="brand" href="./">Pineyear <span lang="zh-Hans">长伴</span> <span lang="zh-Hant">長伴</span></a>
-  <nav aria-label="Language"><a lang="zh-Hans" href="#zh-Hans">简体中文</a><a lang="zh-Hant" href="#zh-Hant">繁體中文</a><a lang="en" href="#en">English</a></nav>
+  <nav aria-label="Explore"><a href="./caregivers/">Caregivers</a><a href="./privacy-first/">Privacy first</a><a href="./clinic-report/">Visit report</a><a href="#support">Support</a></nav>
 </header>
 <main>
-<h1>Pineyear｜长伴 · 長伴</h1>
+<aside class="hero">
+  <aside class="intro">
+    <small>Family care journal　/　0–18</small>
+    <h1>3 AM. One hand. Everyone on the same page.</h1>
+    <p lang="zh-Hans">凌晨三点，一只手，也能让全家安心接手。</p>
+    <p>Log a feed while you hold your baby. When the next person takes over, they can see what happened and when.</p>
+    <a class="action" href="./caregivers/">Plan a handoff →</a>
+  </aside>
+  <span class="night">
+    <span class="moon"></span>
+    <strong>03:00</strong>
+    <span>Tonight’s handoff</span>
+    <span class="entry">02:12　Bottle · 90 mL</span>
+    <span class="entry">02:36　Asleep</span>
+    <small>Sample journal · 2 entries</small>
+  </span>
+</aside>
+<h2>What stays free</h2>
+<table class="plans">
+<caption>One plan per household</caption>
+<thead><tr><th scope="col">Free forever</th><th scope="col">Family Plus</th></tr></thead>
+<tbody>
+<tr><td>Two people can log care. Others join free to read the safety banner and shared sections.</td><td>Additional caregivers (3+) can log in the sections a guardian allows, each in their own language. Read-only roles stay read-only.</td></tr>
+<tr><td>Medication checks, growth charts and one region’s vaccine schedule.</td><td>Compare vaccine schedules for two regions side by side by antigen.</td></tr>
+<tr><td>View history offline, keep an encrypted local medical record folder on-device, and export JSON, CSV and Open Archive v1.0 without signing in.</td><td>Prepare a full pediatric clinic &amp; vaccination vector PDF, and customise Appearance Studio luxury skins and layout.</td></tr>
+</tbody>
+</table>
+<p>If Plus ends, everyone stays in the household. Your history and free exports remain available within your permissions.</p>
+<aside class="pair">
+  <aside>
+    <small>01　/　Medication records</small>
+    <h2>Keep the label verbatim</h2>
+    <p>Names, strengths, doses and instructions stay exactly as entered, in every language. Pineyear never translates them or converts units.</p>
+    <ol>
+      <li>Check the interval since the last entry for the same medicine.</li>
+      <li>Flag shared active ingredients across different products.</li>
+      <li>Check the recorded dose count over the past 24 hours.</li>
+      <li>Ask a guardian to review and confirm high-risk entries.</li>
+    </ol>
+  </aside>
+  <aside>
+    <small>02　/　CSV migration</small>
+    <h2>Bring your journal along</h2>
+    <p>Export a CSV from Huckleberry or Nara, or use a compatible generic CSV. PiyoLog has a separate importer.</p>
+    <p>Choose the child and source, preview the entries and review skipped rows before saving. Keep the original file for comparison.</p>
+    <nav aria-label="Explore records"><a href="./privacy-first/">How records stay private →</a><a href="./clinic-report/">See a sample visit report →</a></nav>
+  </aside>
+</aside>
+<h2 id="support">Support　/　使用帮助</h2>
+<nav class="languages" aria-label="Language">
+  <a lang="zh-Hans" href="#zh-Hans">简体中文</a><a lang="zh-Hant-HK" href="#zh-Hant">繁體中文（香港）</a>
+  <a lang="zh-Hant-TW" href="#zh-Hant-TW">繁體中文（台灣）</a><a lang="en" href="#en">English</a>
+  <a lang="ja" href="#ja">日本語</a><a lang="ko" href="#ko">한국어</a>
+  <a lang="fil" href="#fil">Filipino</a><a lang="id" href="#id">Bahasa Indonesia</a>
+</nav>
 <section lang="zh-Hans" id="zh-Hans">
 <h2>简体中文</h2>
 <p>长伴是为成年照护者设计的家庭个人健康记录工具（PHR）。离线记录日常照护，按权限与家人交接。长伴不提供诊断、治疗、剂量计算或临床监护报警。</p>
@@ -26,8 +80,8 @@
 </aside>
 <h3>常见问题（FAQ）</h3>
 <ul>
-<li><strong>离线使用与免费开放导出</strong> — 日常照护记录、四道用药安全防错核对、疫苗接种参考、生长曲线以及完整 JSON / CSV / Open Archive v1.0 数据导出均可免登录离线使用，且永久免费。</li>
-<li><strong>跨设备家庭同步与邀请</strong> — 在「家庭」页通过「通过 Apple 登录」创建家庭，即可使用二维码或 15 分钟有效的 6 位邀请码邀请照护者加入（1–2 个核心席位永久免费含基础协作；Family Plus 解锁第 3 个及以上照护席位、双地区疫苗对照、专业复诊 PDF 与加密云端附件）。</li>
+<li><strong>离线使用、本机加密病历夹与免费开放导出</strong> — 日常照护记录、四道用药安全防错核对、疫苗接种参考、生长曲线、本机加密病历夹以及完整 JSON / CSV / Open Archive v1.0 数据导出均可免登录离线使用，且永久免费。</li>
+<li><strong>跨设备家庭同步与邀请</strong> — 在「家庭」页通过「通过 Apple 登录」创建家庭，即可使用二维码或 15 分钟有效的 6 位邀请码邀请照护者加入（1–2 个核心席位永久免费含基础协作；Family Plus 让第 3 位起的照护人经监护人授权后以各自语言记录，另含双地区抗原疫苗对照、专业儿科复诊与接种矢量 PDF 及外观工坊高定主题与布局）。</li>
 <li><strong>管理或取消 Family Plus 订阅</strong> — 订阅由您的 Apple ID 计费，除非在续费前至少 24 小时取消，否则将自动续期。您可随时在 iOS「设置 → [您的姓名] → 订阅」中管理或取消（卸载应用或删除 Pineyear 账号不会自动取消 Apple ID 订阅）。</li>
 <li><strong>账号与云端数据删除</strong> — 您可随时在应用内进入「家庭 → 偏好与账号 → 账号安全与危险操作 → 删除账号」（或「家庭 → 家庭列表 → 删除账号」）立即删除账号与云端记录，或查阅<a href="./delete-account/#zh-Hans">删除账号说明页</a>。</li>
 </ul>
@@ -48,8 +102,8 @@
 </aside>
 <h3>常見問題（FAQ）</h3>
 <ul>
-<li><strong>離線使用與免費開放匯出</strong> — 日常照護紀錄、四道用藥安全防錯核對、疫苗接種參考、生長曲線以及完整 JSON / CSV / Open Archive v1.0 資料匯出均可免登入離線使用，且永久免費。</li>
-<li><strong>跨裝置家庭同步與邀請</strong> — 於「家庭」分頁使用「透過 Apple 登入」建立家庭，即可透過二維碼或 15 分鐘有效的 6 位數邀請碼邀請照護者加入（1–2 個核心席位永久免費含基本協作；Family Plus 解鎖第 3 個及以上照護席位、雙地區疫苗對照、專業覆診 PDF 與加密雲端附件）。</li>
+<li><strong>離線使用、本機加密病歷夾與免費開放匯出</strong> — 日常照護紀錄、四道用藥安全防錯核對、疫苗接種參考、生長曲線、本機加密病歷夾以及完整 JSON / CSV / Open Archive v1.0 資料匯出均可免登入離線使用，且永久免費。</li>
+<li><strong>跨裝置家庭同步與邀請</strong> — 於「家庭」分頁使用「透過 Apple 登入」建立家庭，即可透過二維碼或 15 分鐘有效的 6 位數邀請碼邀請照護者加入（1–2 個核心席位永久免費含基本協作；Family Plus 讓第 3 位起的照護者經監護人授權後以各自語言記錄，另含雙地區抗原疫苗對照、專業兒科覆診與接種矢量 PDF 及外觀工坊高定主題與佈局）。</li>
 <li><strong>管理或取消 Family Plus 訂閱</strong> — 訂閱由您的 Apple ID 計費，除非於續訂前至少 24 小時取消，否則將自動續期。您可隨時於 iOS「設定 → [您的姓名] → 訂閱項目」中管理或取消（移除應用程式或刪除 Pineyear 帳戶不會自動取消 Apple ID 訂閱）。</li>
 <li><strong>帳戶與雲端資料刪除</strong> — 您可隨時於應用程式內前往「家庭 → 偏好與帳號 → 帳號安全與危險操作 → 刪除帳戶」（或「家庭 → 家庭列表 → 刪除帳戶」）即時刪除帳戶與雲端紀錄，或參閱<a href="./delete-account/#zh-Hant">刪除帳戶說明頁</a>。</li>
 </ul>
@@ -70,8 +124,8 @@
 </aside>
 <h3>Frequently Asked Questions</h3>
 <ul>
-<li><strong>Offline Use &amp; Free Open Export</strong> — Daily care logging, 4-gate medication safety checks, vaccine schedules, growth charts, and full JSON / CSV / Open Archive v1.0 data export work offline without signing in and remain permanently free.</li>
-<li><strong>Cross-Device Family Sync &amp; Invites</strong> — Sign in with Apple in the Family tab to create a household and invite caregivers via QR code or a 15-minute 6-digit code (1–2 core seats include basic collaboration for free; Family Plus unlocks 3+ caregiver seats, dual-region vaccine comparison, clinic PDFs, and encrypted cloud attachments).</li>
+<li><strong>Offline Use, Local Medical Folder &amp; Free Open Export</strong> — Daily care logging, 4-gate medication safety checks, vaccine schedules, growth charts, an encrypted local medical record folder on-device, and full JSON / CSV / Open Archive v1.0 data export work offline without signing in and remain permanently free.</li>
+<li><strong>Cross-Device Family Sync &amp; Invites</strong> — Sign in with Apple in the Family tab to create a household and invite caregivers via QR code or a 15-minute 6-digit code (1–2 core seats include basic collaboration for free; Family Plus adds guardian-approved writing for 3+ caregivers in their own language, dual-region antigen vaccine comparison, full pediatric clinic &amp; vaccination vector PDFs, and Appearance Studio luxury skins and layout).</li>
 <li><strong>Managing or Cancelling Family Plus Subscriptions</strong> — Subscriptions are billed through your Apple ID and auto-renew unless cancelled at least 24 hours before renewal in iOS Settings → [Your Name] → Subscriptions (uninstalling the app or deleting your Pineyear account does not automatically cancel an Apple ID subscription).</li>
 <li><strong>Account &amp; Cloud Data Deletion</strong> — Delete your account and cloud records anytime in-app via Family → Preferences &amp; Account → Account Security &amp; Danger Zone → Delete account (or Family → Households → Delete account), or see the <a href="./delete-account/#en">account deletion guide</a>.</li>
 </ul>
@@ -79,9 +133,44 @@
 <a href="./terms/#en">Terms of service</a>
 <a href="./delete-account/#en">Delete account</a></nav>
 </section>
+<section lang="zh-Hant-TW" id="zh-Hant-TW">
+<h2>繁體中文（台灣）</h2>
+<p>日常紀錄與 JSON、CSV 匯出永久免費。請從「家庭」邀請照護者，並逐項確認權限。</p>
+<p>來信請附裝置與系統版本，請勿附上病歷。</p>
+<nav aria-label="聯絡支援"><a href="mailto:ActOne.Allen@gmail.com?subject=Pineyear%20zh-Hant-TW&amp;body=Device%20%2F%20OS%3A%20">聯絡支援 ↗</a>
+<a href="./caregivers/#zh-Hant-TW">繁體中文（台灣） →</a><a lang="zh-Hant" href="#zh-Hant">常見問題</a></nav>
+</section>
+<section lang="ja" id="ja">
+<h2>日本語</h2>
+<p>毎日の記録と JSON・CSV の書き出しはずっと無料です。「家族」から招待し、項目ごとに権限を確認してください。</p>
+<p>お問い合わせには端末と OS のバージョンを記載し、診療記録は添付しないでください。</p>
+<nav aria-label="サポートに連絡"><a href="mailto:ActOne.Allen@gmail.com?subject=Pineyear%20ja&amp;body=Device%20%2F%20OS%3A%20">サポートに連絡 ↗</a>
+<a href="./caregivers/#ja">日本語 →</a><a lang="en" href="#en">FAQ in English</a></nav>
+</section>
+<section lang="ko" id="ko">
+<h2>한국어</h2>
+<p>일상 기록과 JSON 및 CSV 내보내기는 평생 무료입니다. 가족 탭에서 초대하고 항목별 권한을 확인하세요.</p>
+<p>문의 시 기기와 운영체제 버전을 알려 주세요. 진료 기록은 보내지 마세요.</p>
+<nav aria-label="지원팀에 문의"><a href="mailto:ActOne.Allen@gmail.com?subject=Pineyear%20ko&amp;body=Device%20%2F%20OS%3A%20">지원팀에 문의 ↗</a>
+<a href="./caregivers/#ko">한국어 →</a><a lang="en" href="#en">FAQ in English</a></nav>
+</section>
+<section lang="fil" id="fil">
+<h2>Filipino</h2>
+<p>Laging libre ang pang-araw-araw na tala at pag-export sa JSON at CSV. Sa Pamilya, mag-imbita at suriin ang pahintulot sa bawat bahagi.</p>
+<p>Isama ang modelo ng device at bersyon ng system. Huwag magpadala ng pribadong tala.</p>
+<nav aria-label="Makipag-ugnayan"><a href="mailto:ActOne.Allen@gmail.com?subject=Pineyear%20fil&amp;body=Device%20%2F%20OS%3A%20">Makipag-ugnayan ↗</a>
+<a href="./caregivers/#fil">Filipino →</a><a lang="en" href="#en">FAQ in English</a></nav>
+</section>
+<section lang="id" id="id">
+<h2>Bahasa Indonesia</h2>
+<p>Catatan harian dan ekspor JSON serta CSV selalu gratis. Undang pengasuh di tab Keluarga dan periksa izin tiap bagian.</p>
+<p>Sertakan jenis perangkat dan versi sistem. Jangan kirim rekam medis.</p>
+<nav aria-label="Hubungi dukungan"><a href="mailto:ActOne.Allen@gmail.com?subject=Pineyear%20id&amp;body=Device%20%2F%20OS%3A%20">Hubungi dukungan ↗</a>
+<a href="./caregivers/#id">Bahasa Indonesia →</a><a lang="en" href="#en">FAQ in English</a></nav>
+</section>
 </main>
 <footer>
-  <small>© 2026 Duan Jialin · Pineyear · Support: ActOne.Allen@gmail.com</small>
+  <small>© 2026 Duan Jialin · Pineyear · <a href="https://allennkp.github.io/pineyear-legal/" rel="noopener noreferrer">allennkp.github.io/pineyear-legal</a> · Support: ActOne.Allen@gmail.com</small>
   <nav aria-label="Pineyear"><a href="./privacy/">Privacy</a><a href="./terms/">Terms</a><a href="./delete-account/">Delete account</a><a href="#top">↑ Top</a></nav>
 </footer>
 </body>
